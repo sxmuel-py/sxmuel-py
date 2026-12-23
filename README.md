@@ -71,6 +71,14 @@ const samuel = {
 
 ---
 
+### 🎯 Currently Focused On
+
+- 🏫 Scaling **[NG SIMS](https://ngsims.com.ng)** across Nigerian Nursery, Primary & Secondary schools (Child Safeguarding, QR Gate Passes, Offline-First Ops, and **Clio** AI)
+- 🤖 Designing practical, production-grade AI agents & multi-tenant SaaS architectures
+- ⚡ Obsessing over fast UIs, clean Postgres RLS, and zero-friction onboarding
+
+---
+
 ### 📊 GitHub Pulse
 
 <div align="center">
