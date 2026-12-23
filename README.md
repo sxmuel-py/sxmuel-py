@@ -15,11 +15,11 @@
   <a href="https://ngsims.com.ng">
     <img src="https://img.shields.io/badge/NG_SIMS-ngsims.com.ng-0A3899?style=for-the-badge&logo=vercel&logoColor=white" alt="NG SIMS" />
   </a>
-  <a href="https://resume-seven-bay-39.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-View_Work-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  <a href="https://samuelolatidoye.space">
+    <img src="https://img.shields.io/badge/Portfolio-samuelolatidoye.space-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="mailto:ixsamuel19@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say_Hi-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:hello@samuelolatidoye.space">
+    <img src="https://img.shields.io/badge/Email-hello%40samuelolatidoye.space-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -50,7 +50,7 @@ const samuel = {
 | **[NG SIMS](https://ngsims.com.ng)** | Multi-tenant School Operations Platform for Nigerian Primary & Secondary schools — QR Gate & Child Safeguarding, Anti-Forgery Report Cards, CBT Lab, Fees/Paystack & AI Assistant (**Clio**). | `Next.js` `TypeScript` `Supabase` `PostgreSQL` |
 | **[Quantum Minds Africa](https://github.com/sxmuel-py/quantummindsafrica-org)** | Web platform & community showcase empowering African youth in tech and innovation. | `Next.js` `TypeScript` `Tailwind CSS` |
 | **[Automated School Bell System](https://github.com/sxmuel-py/alarm-sys)** | Real-time automated campus bell & schedule engine built for live school operations. | `TypeScript` `Web Audio` `Next.js` |
-| **[Portfolio & Case Studies](https://resume-seven-bay-39.vercel.app)** | Selected engineering builds including CIS Help Desk, SaaS platforms, and internal tools. | `React` `Next.js` `Vercel` |
+| **[Portfolio & Case Studies](https://samuelolatidoye.space)** | Selected engineering builds including CIS Help Desk, SaaS platforms, and internal tools. | `React` `Next.js` `Vercel` |
 
 ---
 
