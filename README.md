@@ -82,6 +82,14 @@ const samuel = {
   <img src="https://streak-stats.demolab.com?user=sxmuel-py&theme=tokyonight&hide_border=true&background=0D1117&ring=3B82F6&fire=F59E0B&currStreakLabel=10B981" alt="GitHub Streak" />
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sxmuel-py/sxmuel-py/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sxmuel-py/sxmuel-py/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/sxmuel-py/sxmuel-py/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
 ---
 
 <div align="center">
